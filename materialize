@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cookie Gallery</title>
+
+  <!-- Materialize CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+  <!-- Your existing CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+</head>
+
+<body class="orange lighten-5">
+
+  <!-- NAVIGATION -->
+  <nav class="orange darken-2">
+    <div class="nav-wrapper container">
+      <a href="index.html" class="brand-logo">Cookie Site</a>
+      <ul class="right">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipe.html">Recipes</a></li>
+        <li><a href="tips.html">Tips</a></li>
+        <li><a href="materialize.html">Gallery</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <div class="container center-align">
+    <h3>Cookie Gallery</h3>
+    <p>Explore some delicious cookie creations and baking inspiration.</p>
+  </div>
+
+  <!-- IMAGE CARDS -->
+  <div class="container">
+    <div class="row">
+
+      <div class="col s12 m4">
+        <div class="card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c">
+            <span class="card-title">Chocolate Chip</span>
+          </div>
+          <div class="card-content">
+            <p>Classic cookies with a soft center and rich chocolate chips.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col s12 m4">
+        <div class="card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1599785209707-28c43c1c90c9">
+            <span class="card-title">Sugar Cookies</span>
+          </div>
+          <div class="card-content">
+            <p>Perfect for decorating and special occasions.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col s12 m4">
+        <div class="card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35">
+            <span class="card-title">Oatmeal Cookies</span>
+          </div>
+          <div class="card-content">
+            <p>Hearty cookies with a chewy texture and warm flavor.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CIRCULAR IMAGE -->
+  <div class="container center-align">
+    <h4>Fresh from the Oven</h4>
+    <img src="https://images.unsplash.com/photo-1542826438-bd32f43d626f" 
+         class="circle responsive-img" 
+         style="width:200px;">
+  </div>
+
+  <!-- VIDEO EMBED -->
+  <div class="container">
+    <h4 class="center-align">How to Bake Perfect Cookies</h4>
+    <div class="video-container">
+      <iframe src="https://www.youtube.com/embed/rEdl2Uetpvo" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="page-footer orange darken-2">
+    <div class="container center-align">
+      © 2026 Cookie Baking Site
+    </div>
+  </footer>
+
+  <!-- Materialize JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+</body>
+</html>
